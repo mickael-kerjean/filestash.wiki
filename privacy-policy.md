@@ -15,7 +15,6 @@ For performance reasons, the connections to third party services might be kept i
 
 You can remove your personal information by flushing your browser cache and send an email to remove the logs where your ip address is identified.
 
-Nuage will not charge any fee for your access request, but may charge an administrative fee for providing a copy of your Personal Information.
 In order to protect your Personal Information we may require identification from you before releasing the requested information.
 
 
