@@ -5,9 +5,10 @@ We've shipped a lot of nice org mode related features in nuage:
 
 Other cool stuff while clicking on:
 - the line number: toggles the element in this line
+- a todo keyword: toggle the state of your todo
 - the "*" char in the title: toggle the headline 
 - a checkbox: toggles it
-- priority: change the priority
+- a priority: change the priority
 
 
 
