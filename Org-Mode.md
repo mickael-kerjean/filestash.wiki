@@ -1,0 +1,13 @@
+We've shipped a lot of nice org mode related features in nuage:
+- a dedicated view for the todolist
+- a dedicated view for the agenda
+- a toggle button to fold your headlines as if you were in the real org mode
+
+Other cool stuff while clicking on:
+- the line number: toggles the element in this line
+- the "*" char in the title: toggle the headline 
+- a checkbox: toggles it
+- priority: change the priority
+
+
+
