@@ -6,6 +6,8 @@ We've shipped a lot of nice org mode related features in nuage:
 - a toggle button to fold your headlines as if you were in the real org mode
 
 Other cool stuff while clicking on:
+- link navigation: well, just click on it
+- image preview: you got it right, just click on it
 - the line number: toggles the element in this line
 - a todo keyword: toggle the state of your todo
 - the "*" char in the title: toggle the headline 
