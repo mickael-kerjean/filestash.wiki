@@ -1,4 +1,4 @@
-![menubar view](http://archive.kerjean.me/public/2018/nuage_org.jpg)
+![menubar view](http://archive.kerjean.me/public/2018/nuage_org1.jpg)
 
 We've shipped a lot of nice org mode related features in nuage:
 - a dedicated view for the todolist
