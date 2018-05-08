@@ -14,5 +14,5 @@ Other cool stuff while clicking on:
 - a checkbox: toggles it
 - a priority: change the priority
 
-Want to try, checkout the [demo](http://nuage.kerjean.me)
+Wana try? Checkout the [demo](http://nuage.kerjean.me)
 
