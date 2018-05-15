@@ -1,7 +1,7 @@
 # Heroku
 
-COMING SOON
+COMING SOON (< end of may)
 
 # Lambda
 
-COMING SOON
+COMING SOON (<end of may)
