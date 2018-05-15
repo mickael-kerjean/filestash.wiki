@@ -1,5 +1,10 @@
 # With docker and docker-compose
-Or with [docker](https://hub.docker.com/r/machines/nuage/) and [Docker compose](https://github.com/mickael-kerjean/nuage/blob/master/docker/docker-compose.yml)
+
+```
+mkdir nuage && cd nuage
+curl -X GET https://raw.githubusercontent.com/mickael-kerjean/nuage/master/docker/docker-compose.yml > docker-compose.yml
+docker-compose up -d
+```
 
 # Without docker
 ```
