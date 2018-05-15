@@ -14,6 +14,13 @@ Other cool stuff from a click on the text:
 - checkbox: toggles it
 - priority: change the priority
 
-Wana try? Checkout the [demo](http://nuage.kerjean.me), you can get an overview of the features by going on:
+![org mode demo](https://raw.githubusercontent.com/mickael-kerjean/nuage/master/.assets/img/orgmode.gif)
 
-`git -> type https://github.com/mickael-kerjean/nuage_org_demo in the repo field -> connect`
+<p align="center">
+<a href="http://nuage.kerjean.me"><img src="https://raw.githubusercontent.com/mickael-kerjean/nuage/documentation/.assets/img/button_demo.png" /></a>
+</p>
+
+To get an overview of the features:
+```
+git -> type https://github.com/mickael-kerjean/nuage_org_demo in the repo field -> connect
+```
