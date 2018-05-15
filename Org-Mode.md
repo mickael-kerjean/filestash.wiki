@@ -1,9 +1,9 @@
 ![menubar view](http://archive.kerjean.me/public/2018/nuage_orgmode.jpg)
 
 We've shipped a lot of nice org mode related features in nuage:
-- todolist: in a dedicated view (yes it supports tags + inheritance, checkbox, priority and more)
-- agenda: in a dedicated view (supporting everything from the todolist + recurrent event)
-- toggle button: to fold your headlines as if you were in the real org mode
+- todolist: supports for tags with inheritance, checkbox, priority and more
+- agenda: supporting everything from the todolist + recurrent event
+- toggle button: fold headlines as in the real org mode
 
 Other cool stuff from a click on the text:
 - link navigation: navigate to another org doc or website with just a tap on mobile
