@@ -12,4 +12,4 @@ node server/index.js
 
 # With Termux
 
-COMING SOON
+COMING SOON (< end of may)
