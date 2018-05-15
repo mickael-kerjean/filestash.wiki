@@ -1,4 +1,4 @@
-# With docker and docker-compose
+# With docker and docker-compose (Recommended)
 
 ```
 mkdir nuage && cd nuage
