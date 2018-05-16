@@ -1,0 +1,1 @@
+If you aren't familiar with org mode, checkout out my tutorial about [orgmode](https://mickael.kerjean.me/2017/03/20/emacs-tutorial-series-episode-2/) or if you have time [the emacs tutorial series](https://mickael.kerjean.me/2017/03/18/emacs-tutorial-series-episode-0/)
