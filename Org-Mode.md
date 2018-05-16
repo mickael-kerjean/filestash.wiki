@@ -12,9 +12,9 @@ Nuage v0.1 release brings a lot of the sweetness that makes org mode awesome and
 - toggle button: fold headlines
 - text interaction with:
   - link: navigate to another org doc or website
-  - image: bring a preview
-  - line numbers: toggles the element in this line
-  - todo keyword: toggle the state of your todo
+  - image: brings a preview
+  - line number: toggles the element in this line
+  - todo keyword: toggles the state of your todo
   - the "*" char in the title: toggle the headline 
   - checkbox: toggles it
   - priority: change the priority
