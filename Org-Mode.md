@@ -38,6 +38,6 @@ To get an overview of the features:
 
 <hr>
 
-Not really familiar with org mode? Checkout out my [orgmode tutorial](https://mickael.kerjean.me/2017/03/20/emacs-tutorial-series-episode-2/) or if you a bit of free time [the 5 episodes emacs tutorial series](https://mickael.kerjean.me/2017/03/18/emacs-tutorial-series-episode-0/)
+Not really familiar with org mode? Checkout out my [orgmode tutorial](https://mickael.kerjean.me/2017/03/20/emacs-tutorial-series-episode-2/) or if you have a bit of free time [the 5 episodes emacs tutorial series](https://mickael.kerjean.me/2017/03/18/emacs-tutorial-series-episode-0/)
 
 <hr>
