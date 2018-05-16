@@ -9,7 +9,7 @@ That's why I built this:
 Nuage v0.1 release brings a lot of the sweetness that makes org mode awesome and makes it accessible to any touch based devices:
 - todolist: supports for tags with inheritance, checkbox, priority and more
 - agenda: supporting everything from the todolist + recurrent event
-- toggle button: fold headlines as in the real org mode
+- toggle button: fold headlines
 - text interaction with:
   - link: navigate to another org doc or website
   - image: bring a preview
