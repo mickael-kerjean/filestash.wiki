@@ -1,6 +1,6 @@
 > Org mode is to emacs what Angry bird was to iOS before Pokemon came in: It’s emacs killer app except it’s nowhere close to become obsolete anytime soon.
 > 
-> Me
+> A random dude
 
 That's why I built this:
 
