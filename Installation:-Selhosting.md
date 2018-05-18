@@ -20,6 +20,6 @@ node server/index.js
 ```
 apt update
 apt install curl nodejs git g++ make
-curl https://raw.githubusercontent.com/mickaelcurl https://raw.githubusercontent.com/mickael-kerjean/nuage/master/.assets/scripts/termux_install.sh-kerjean/nuage/master/.assets/scripts/termux_install.sh | bash
+https://raw.githubusercontent.com/mickael-kerjean/nuage/master/.assets/scripts/termux_install.sh-kerjean/nuage/master/.assets/scripts/termux_install.sh | bash
 apt remove git g++ make
 ```
