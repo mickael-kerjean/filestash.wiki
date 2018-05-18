@@ -17,4 +17,6 @@ node server/index.js
 
 # With Termux
 
-COMING SOON (< end of may)
+```
+curl https://raw.githubusercontent.com/mickael-kerjean/nuage/master/.assets/scripts/termux_install.sh | bash
+```
