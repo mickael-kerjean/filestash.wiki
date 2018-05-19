@@ -27,3 +27,7 @@ apt update
 apt install curl
 curl -L https://link.kerjean.me/install_nuage_termux | bash
 ```
+To start the daemon:
+```
+nuage
+```
