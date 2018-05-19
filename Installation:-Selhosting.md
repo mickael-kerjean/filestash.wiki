@@ -26,11 +26,12 @@ curl -L https://link.kerjean.me/install_nuage_debian.sh | sudo bash
 apt update
 apt install curl
 curl -L https://link.kerjean.me/install_nuage_termux | bash
-```
-To start the daemon:
-```
+# start the daemon
 nuage
 ```
 Open up a browser and navigate to: `http://127.0.0.1:8334`. From here either you can either:
 1. be a superhero and remind the url (to help you remind: 8334 => beer)
-2. open up chrome -> open the menu -> Add to homescreen
+2. make it appear as an app on your homescreen: 
+```
+open up chrome -> open the menu -> Add to homescreen
+```
