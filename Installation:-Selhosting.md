@@ -1,13 +1,13 @@
 # docker-compose
 
-```
+``` bash
 mkdir nuage && cd nuage
 curl -X GET https://raw.githubusercontent.com/mickael-kerjean/nuage/master/docker/docker-compose.yml > docker-compose.yml
 docker-compose up -d
 ```
 
 # without docker
-```
+``` bash
 git clone https://github.com/mickael-kerjean/nuage
 cd nuage
 npm install
@@ -20,7 +20,7 @@ node server/index.js
 requires to install [Termux](https://termux.com/) (either from the [play store](https://play.google.com/store/apps/details?id=com.termux) or [fdroid](https://f-droid.org/packages/com.termux/))
 
 open Termux and type:
-```
+``` bash
 apt update
 apt install curl
 # The next step will take a long time to complete (~1h on my android device)
