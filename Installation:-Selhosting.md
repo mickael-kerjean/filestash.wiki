@@ -1,4 +1,4 @@
-# With docker and docker-compose
+# docker-compose
 
 ```
 mkdir nuage && cd nuage
@@ -6,7 +6,12 @@ curl -X GET https://raw.githubusercontent.com/mickael-kerjean/nuage/master/docke
 docker-compose up -d
 ```
 
-# Without docker
+# without docker
+- debian, ubuntu: 
+```
+curl -L https://link.kerjean.me/install_nuage_debian.sh | sudo bash
+```
+- plain installation:
 ```
 git clone https://github.com/mickael-kerjean/nuage
 cd nuage
@@ -15,11 +20,9 @@ npm run build
 node server/index.js
 ```
 
-# With Termux
-
+# Android (with termux)
 ```
 apt update
-apt install curl nodejs git g++ make
-https://raw.githubusercontent.com/mickael-kerjean/nuage/master/.assets/scripts/termux_install.sh-kerjean/nuage/master/.assets/scripts/termux_install.sh | bash
-apt remove git g++ make
+apt install curl
+curl https://link.kerjean.me/install_nuage_termux | bash
 ```
