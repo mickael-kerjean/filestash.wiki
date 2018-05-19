@@ -12,6 +12,9 @@ docker-compose up -d
 apt-get update && apt-get install curl
 curl https://link.kerjean.me/nuage_install_debian | sudo bash
 ```
+```
+service nuage start
+```
 - Other:
 ``` bash
 git clone https://github.com/mickael-kerjean/nuage
