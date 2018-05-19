@@ -24,7 +24,7 @@ curl -L https://link.kerjean.me/install_nuage_termux | bash
 # start the daemon
 nuage
 ```
-Open up a browser and navigate to: `http://127.0.0.1:8334`. From here either you can either:
+Open up a browser and navigate to: `http://127.0.0.1:8334`. From here you can either:
 1. be a superhero and remind the url (to help you remind: 8334 => beer)
 2. make it appear as an app on your homescreen: 
 ```
