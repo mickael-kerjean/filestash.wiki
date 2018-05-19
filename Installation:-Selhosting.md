@@ -15,11 +15,6 @@ npm run build
 node server/index.js
 ```
 
-If you encounter errors, you can try our automated scripts for debian/ubuntu:
-```
-curl -L https://link.kerjean.me/install_nuage_debian.sh | sudo bash
-```
-
 
 # Android (with termux)
 ```
