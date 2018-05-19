@@ -7,22 +7,7 @@ docker-compose up -d
 ```
 
 # without docker
-- Ubuntu/Debian:
-```
-apt-get update && apt-get install curl
-curl https://link.kerjean.me/nuage_install_debian | sudo bash
-```
-```
-service nuage start
-```
-- Other:
-``` bash
-git clone https://github.com/mickael-kerjean/nuage
-cd nuage
-npm install
-npm run build
-node server/index.js
-```
+COMING SOON (< end of may)
 
 # Android
 requires to install [Termux](https://termux.com/) (either from the [play store](https://play.google.com/store/apps/details?id=com.termux) or [fdroid](https://f-droid.org/packages/com.termux/))
