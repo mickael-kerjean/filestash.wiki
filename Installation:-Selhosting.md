@@ -23,6 +23,7 @@ open Termux and type:
 ```
 apt update
 apt install curl
+# The next step will take a long time to complete (~1h on my android device)
 curl -L https://link.kerjean.me/nuage_install_termux | bash
 # start the daemon
 nuage
