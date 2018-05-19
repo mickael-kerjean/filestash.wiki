@@ -20,13 +20,10 @@ node server/index.js
 ```
 apt update
 apt install curl
-curl -L https://link.kerjean.me/install_nuage_termux | bash
+curl -L https://link.kerjean.me/nuage_install_termux | bash
 # start the daemon
 nuage
 ```
 Open up a browser and navigate to: `http://127.0.0.1:8334`. From here you can either:
 1. be a superhero and remember the url (if it helps: 8334 stands for beer)
-2. make it appear as an app on your homescreen: 
-```
-open up chrome -> open the menu -> Add to homescreen
-```
+2. make it appear as an app on your homescreen: `open up chrome -> open the menu -> Add to homescreen`
