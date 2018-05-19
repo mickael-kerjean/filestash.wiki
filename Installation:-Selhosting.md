@@ -25,5 +25,5 @@ curl -L https://link.kerjean.me/install_nuage_debian.sh | sudo bash
 ```
 apt update
 apt install curl
-curl https://link.kerjean.me/install_nuage_termux | bash
+curl -L https://link.kerjean.me/install_nuage_termux | bash
 ```
