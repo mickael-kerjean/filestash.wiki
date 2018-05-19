@@ -19,7 +19,7 @@ node server/index.js
 # Android
 requires to install [termux](https://termux.com/) (either from the [play store](https://play.google.com/store/apps/details?id=com.termux) or [fdroid](https://f-droid.org/packages/com.termux/))
 
-open termux and copy and paste:
+open termux and type:
 ```
 apt update
 apt install curl
