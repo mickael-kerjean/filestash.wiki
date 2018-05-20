@@ -7,7 +7,7 @@ docker-compose up -d
 ```
 
 # without docker
-COMING SOON (< end of may)
+COMING SOON (< end of June)
 
 # Android
 requires to install [Termux](https://termux.com/) (either from the [play store](https://play.google.com/store/apps/details?id=com.termux) or [fdroid](https://f-droid.org/packages/com.termux/))
