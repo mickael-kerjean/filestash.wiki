@@ -4,4 +4,4 @@ COMING SOON (< end of may)
 
 # Lambda
 
-COMING SOON (<end of may)
+The installation process for Lambda deployement is only available for people supporting the project via our [patreon page](https://patreon.com/mickaelk)
