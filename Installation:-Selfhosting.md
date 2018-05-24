@@ -7,7 +7,7 @@ docker-compose up -d
 ```
 
 # without docker
-Support for Ubuntu, Debian, Red Hat Enterprise Linux and Windows is for customers only. 
+Support for Ubuntu, Debian, Red Hat Enterprise Linux and Windows is for companies or individual supporting the project: 
 - Individual via [Patreon](https://patreon.com/mickaelk)
 - Companies via [Patreon](https://patreon.com/mickaelk) or [contact us directly](mailto:mickael@kerjean.me)
 
