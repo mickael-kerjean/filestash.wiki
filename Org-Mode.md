@@ -2,7 +2,7 @@
 > 
 > A random dude (me)
 
-That's why I built this:
+Nuage latest release has brought org mode out of emacs:
 
 ![menubar view](http://archive.kerjean.me/public/2018/nuage_orgmode.jpg)
 
