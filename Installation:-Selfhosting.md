@@ -7,12 +7,9 @@ docker-compose up -d
 ```
 
 # without docker
-- Ubuntu/Debian:
-```
-COMING SOON (< end of may)
-```
-- Redhat: Supported as part of our customer plan. Drop us an [email](mickael@kerjean.me)
-- Windows: Supported as part of our customer plan. Drop us an [email](mickael@kerjean.me)
+Support for Ubuntu, Debian, Red Hat Enterprise Linux and Windows is for customers only. 
+- Individual via [Patreon](https://patreon.com/mickaelk)
+- Companies via [Patreon](https://patreon.com/mickaelk) or [contact us directly](mailto:mickael@kerjean.me)
 
 # Android
 requires to install [Termux](https://termux.com/) (either from the [play store](https://play.google.com/store/apps/details?id=com.termux) or [fdroid](https://f-droid.org/packages/com.termux/))
