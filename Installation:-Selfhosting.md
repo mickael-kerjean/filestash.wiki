@@ -1,5 +1,4 @@
-# docker-compose
-
+# with docker
 ``` bash
 mkdir nuage && cd nuage
 curl -X GET https://raw.githubusercontent.com/mickael-kerjean/nuage/master/docker/docker-compose.yml > docker-compose.yml
