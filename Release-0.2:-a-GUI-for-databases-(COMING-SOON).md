@@ -1,25 +1,21 @@
 # DRAFT
 
-SQL is powerfull but you don't become a SQL ninja overnight. Nuage is a Dropbox-like interface to your data wherever this data is located. The latest release makes anybody able to use Dropbox able to manage data in your system.
+SQL is powerfull but you don't become a SQL ninja overnight. Nuage is a Dropbox-like interface to your data wherever this data is located. The latest release makes anybody able to use Dropbox able to manage data in your system by making it a fine admin backend solution.
 
-It won't replace SQL ever but for those who don't manipulate SQL on a daily basis, nuage is a fine admin backend solution:
+It does that by looking at your schema, databases and tables and abstract all that as if you were just navigating through some files and folders:
 
-IMAGE
+[ANIMATED GIF]
 
+A large inspiration for this release comes from the Python world with the Django admin site which lets you create admin site automatically (if you use Django). The value of proposition is:
+- no configuration required
+- can be use by anyone without technical expertise
+- works everywhere on every device
 
-For all those people who aren't willing to learn SQL, we're providing an easy to use GUI that let anybody who knows how to use dropbox
+Wanna try? Checkout the [demo]
 
-Nuage v0.2 is an attempt to create an easy to use backend to manage data on a database without asking any technical expertise for its users. 
+Using nuage is a 5 minutes job:
+1. 3 minutes: to have a look at the [demo]()
+2. 1 min30: to decide wether if you want to selfhost on your server, our servers, other people servers
+3. 0m30s: for the actual install
 
- 
-
-
-bring the sweetness of Django admin out of the Python world.
-
-Django people have this awesome feature that is very unique to their stack: the Djando Admin site that can be pretty much automatically generated for your application.
-
-
-
-
-, an easy to use package everyone can use without messing up with your data. The reason we did this is technical people shouldn't be the only one capable of working up with data, there's all sort
-
+Hope you enjoy nuage `:)`
