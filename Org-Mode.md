@@ -2,11 +2,11 @@
 > 
 > A random dude (me)
 
-Nuage latest release has brought org mode out of emacs:
+Nuage has brought org mode out of emacs:
 
 ![menubar view](http://archive.kerjean.me/public/2018/nuage_orgmode.jpg)
 
-Nuage v0.1 release brings a lot of the sweetness that makes org mode awesome without denaturing it or trying to reinvent it but rather by making it available to any touch based devices:
+Nuage v0.1 release brought a lot of the sweetness that makes org mode awesome without denaturing it or trying to reinvent it but rather by making it available to any touch based devices:
 - todolist: supports for tags with inheritance, checkbox, priority and more
 - agenda: supporting everything from the todolist + recurrent event
 - toggle button: fold headlines
