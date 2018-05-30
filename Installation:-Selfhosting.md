@@ -8,7 +8,7 @@ docker-compose up -d
 
 - Dropbox alternative installation:
 ```
-COMING SOON (< END OF JULY)
+COMING SOON (< end of year 2018)
 ```
 
 # without docker
