@@ -1,4 +1,6 @@
-# DRAFT
+- [ ] Mysql Connector
+- [ ] Postgres Connector
+- [ ] Form editor
 
 SQL is powerfull but you don't become a SQL ninja overnight. Nuage is a Dropbox-like interface to your data wherever this data is located. The latest release makes anybody able to use Dropbox able to manage data in your system by making it a fine admin backend solution.
 
