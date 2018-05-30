@@ -1,6 +1,5 @@
-This will be the release not as soon as all the features will be ready. The development is still in progress
-
-====================
+This will be the release note as soon as all the features are ready: development is still in progress
+---------------------------------
 
 Your pictures support your memories. Because I wasn't happy with any existing solution to host my photos, I've added a lot of exciting features to nuage:
 
