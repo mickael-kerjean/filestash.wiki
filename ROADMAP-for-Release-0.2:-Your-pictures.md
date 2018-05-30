@@ -7,5 +7,5 @@ What's new:
 - image preview: the grid view shows a preview of your pictures 
 - image metadata: pictures contains a lot of information known as metadata, you can acess those infos straight from nuage
 - optimisation: your pictures are lazyloaded and resized on the fly to make your experience much faster and bandwith friendly
-- UI improvements: many minor improvements
+- UI improvements: many minor improvements to make nuage more user friendly
 - bugfixes: quite a few bugs were fix
