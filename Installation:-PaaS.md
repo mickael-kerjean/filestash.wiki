@@ -1,6 +1,6 @@
 # Heroku
 
-COMING SOON (< end of may)
+Some people made it works successfully, a pull request was created and will be merge upon completion. 
 
 # Lambda
 
