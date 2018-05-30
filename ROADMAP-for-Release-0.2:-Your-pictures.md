@@ -1,4 +1,4 @@
-Your pictures support your memories. Because I wasn't happy with all those solutions to host my photos, I've add a lot of exciting features to nuage:
+Your pictures support your memories. Because I wasn't happy with any existing solution to host my photos, I've added a lot of exciting features to nuage:
 
 [GIF]
 
