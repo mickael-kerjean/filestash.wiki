@@ -5,6 +5,7 @@ mkdir nuage && cd nuage
 curl -X GET https://raw.githubusercontent.com/mickael-kerjean/nuage/master/docker/docker-compose.yml > docker-compose.yml
 docker-compose up -d
 ```
+
 - Dropbox alternative installation:
 ```
 COMING SOON (< END OF JULY)
