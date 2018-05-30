@@ -1,5 +1,5 @@
 # with docker
-*Disclaimer*: SSL is very strongly recommended. Your session cookie are encrypted but anyone stealing it could access your storage backend. Do yourself a favor and don't use plain HTTP.
+***Disclaimer**: SSL is very strongly recommended. Your session cookie are encrypted but anyone stealing it could access your storage backend. Do yourself a favor and don't use plain HTTP.*
 
 - Basic Installation:
 ``` bash
