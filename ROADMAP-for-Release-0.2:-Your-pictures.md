@@ -9,3 +9,5 @@ What's new:
 - optimisation: your pictures are lazyloaded and resized on the fly to make your experience much faster and bandwith friendly
 - UI improvements: many minor improvements to make nuage more user friendly
 - bugfixes: quite a few bugs were fix
+
+If selfhosting is your thing, I've release a new installer for docker to make your very own multi users alternative to Dropbox
