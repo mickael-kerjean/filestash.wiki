@@ -9,7 +9,7 @@ What's new:
 - [X] image preview: the grid view shows a preview of your pictures 
 - [X] image metadata: pictures contains a lot of information known as metadata, you can acess those infos (EXIF) straight from nuage
 - [ ] Navigate previous/next pictures
-- [ ] support for RAW files: [list of different extension](https://www.quora.com/What-is-the-file-extension-of-RAW-image-files), [another one](https://www.quora.com/What-is-the-file-extension-of-RAW-image-files)
+- [ ] support for RAW photos: [list of different extension](https://www.quora.com/What-is-the-file-extension-of-RAW-image-files), [another one](https://www.quora.com/What-is-the-file-extension-of-RAW-image-files)
 - [X] optimisation: your pictures are lazyloaded and resized on the fly to make your experience much faster and bandwith friendly
 - [X] UI improvements: many minor improvements to make nuage more user friendly
 - [ ] documentation: new installer to create your own dropbox alternative
