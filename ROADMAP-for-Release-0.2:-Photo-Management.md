@@ -1,4 +1,4 @@
-This release is centered around building a confy place to host your own photos. because A GIF worth more than blabla, this is it in action:
+This release is centered around building a confy place to host your own photos. because a GIF is worth more than blabla, this is it in action:
 
 [GIF Pictures]
 
