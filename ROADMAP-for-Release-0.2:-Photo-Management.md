@@ -11,7 +11,7 @@ What's new:
 - [ ] Navigate previous/next pictures
 - [X] optimisation: your pictures are lazyloaded and resized on the fly to make your experience much faster and bandwith friendly
 - [X] UI improvements: many minor improvements to make nuage more user friendly
-- [ ] documentation: creating a dropbox alternative
+- [ ] documentation: new installer to create your own dropbox alternative
 - [X] bugfixes: quite a few bugs were fix
 
 To get started with nuage you can either:
