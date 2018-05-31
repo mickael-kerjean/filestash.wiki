@@ -2,6 +2,7 @@ Having a place to store your data is nice but it isn't better to find those thin
 This release adds 2 very important features to nuage: tag and search
 
 **Search**: It works as you'd expected
+
 **Tags**: Tagged data appear as a folder in the homepage alonside your frequently access data
 
 TODO:
