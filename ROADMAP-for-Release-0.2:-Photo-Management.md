@@ -1,8 +1,6 @@
-Having a confy place to host photos is a must have to me but I was never really happy with the existing solutions so I brought new features to nuage to make it a good enough solution for photo management.
-
+This release is centered around building a confy place to host your own photos. because A GIF worth more than blabla, this is it in action:
 
 [GIF Pictures]
-
 
 What's new:
 - [X] grid view: show list of files as a grid
@@ -14,8 +12,3 @@ What's new:
 - [X] UI improvements: many minor improvements to make nuage more user friendly
 - [ ] documentation: new installer to create your own dropbox alternative
 - [X] bugfixes: quite a few bugs were fix
-
-To get started with nuage you can either:
-- selfhost it on your own server
-- use it from the demo
-- host it somewhere else
