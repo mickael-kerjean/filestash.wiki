@@ -33,3 +33,5 @@ nuage
 Open up a browser and navigate to: `http://127.0.0.1:8334`. From here you can either:
 1. be a superhero and remember the url (if it helps: 8334 stands for beer)
 2. make it appear as an app on your homescreen: `open up chrome -> open the menu -> Add to homescreen`
+
+*Notes:* For performance and battery saving reasons, CPU intensive features such as generating image preview on the fly aren't enable from the termux installer
