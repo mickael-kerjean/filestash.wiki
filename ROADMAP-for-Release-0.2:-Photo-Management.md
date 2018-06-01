@@ -9,7 +9,7 @@ What's new:
 - [ ] navigation: via buttons (previous, next), image number or swipe
 - [ ] smart preloading of photos that only triggers after you use the navigation buttons
 - [ ] support for RAW photos: [list of different extension](https://www.quora.com/What-is-the-file-extension-of-RAW-image-files), [another one](https://www.quora.com/What-is-the-file-extension-of-RAW-image-files)
-- [X] optimisation: your pictures are lazyloaded and resized on the fly to make your experience much faster and bandwith friendly
+- [X] optimisation: pictures are lazyloaded and resized on the fly to make user experience much faster and bandwith friendly
 - [X] UI improvements: many minor improvements to make nuage more user friendly
 - [ ] documentation: new installer to create your own dropbox alternative
 - [X] bugfixes: quite a few bugs were fix
