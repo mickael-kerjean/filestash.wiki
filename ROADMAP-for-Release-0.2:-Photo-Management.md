@@ -11,5 +11,5 @@ What's new:
 - [ ] support for RAW photos: [list of different extension](https://www.quora.com/What-is-the-file-extension-of-RAW-image-files), [another one](https://www.quora.com/What-is-the-file-extension-of-RAW-image-files)
 - [X] optimisation: pictures are lazyloaded and resized on the fly to make user experience much faster and bandwith friendly
 - [X] UI improvements: many minor improvements to make nuage more user friendly
-- [ ] documentation: new installer to create your own dropbox alternative
+- [ ] documentation: new installer to create a full blown dropbox alternative
 - [X] bugfixes: quite a few bugs were fix
