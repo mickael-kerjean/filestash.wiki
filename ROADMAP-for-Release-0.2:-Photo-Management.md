@@ -9,7 +9,7 @@ What's new:
 - [X] image metadata: provide an information popup showing relevant EXIF Metadata including location, captured date, camera and shooting parameters
 - [X] navigation: via swiping, buttons (previous, next) or typing a page number
 - [ ] support for RAW photos: 
-  - [ ] TIFF
+  - [X] TIFF
   - [ ] CR2
   - [ ] [list of different extension](https://www.quora.com/What-is-the-file-extension-of-RAW-image-files), [another one](https://www.quora.com/What-is-the-file-extension-of-RAW-image-files)
 - [X] optimisation: 
