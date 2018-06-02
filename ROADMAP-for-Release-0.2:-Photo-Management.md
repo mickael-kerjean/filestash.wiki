@@ -6,7 +6,7 @@ What's new:
 - [X] grid view: display files as a list or grid
 - [X] image preview: the grid view shows a preview of your pictures 
 - [X] image metadata: View EXIF Metadata including location, captured date, camera and shooting parameters
-- [X] navigation: via buttons (previous, next), image number or swipe
+- [X] navigation: via swiping, buttons (previous, next) or typing a page number
 - [X] smart preloading of photos that only triggers after you use the navigation buttons
 - [ ] support for RAW photos: 
   - [ ] TIFF
