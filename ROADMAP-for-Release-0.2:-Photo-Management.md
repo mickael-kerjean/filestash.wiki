@@ -3,9 +3,9 @@ This release is centered around building a confy place to host your own photos. 
 [GIF Pictures]
 
 What's new:
-- [X] grid view: show list of files as a grid
+- [X] grid view: display files as a list or grid
 - [X] image preview: the grid view shows a preview of your pictures 
-- [X] image metadata: pictures contains a lot of information known as metadata, you can acess those infos (EXIF) straight from nuage
+- [X] image metadata: View EXIF Metadata including location, captured date, camera and shooting parameters
 - [X] navigation: via buttons (previous, next), image number or swipe
 - [X] smart preloading of photos that only triggers after you use the navigation buttons
 - [ ] support for RAW photos: [list of different extension](https://www.quora.com/What-is-the-file-extension-of-RAW-image-files), [another one](https://www.quora.com/What-is-the-file-extension-of-RAW-image-files)
