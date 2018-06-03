@@ -8,7 +8,7 @@ What's new:
   - [X] image preview displayed directly from the grid view
 - [X] image metadata: provide an information popup showing relevant EXIF Metadata including location, captured date, camera and shooting parameters
 - [X] navigation: via swiping, buttons (previous, next) or typing a page number
-- [ ] support for RAW photos: 
+- [X] support for RAW photos: 
   - [X] TIFF
   - [X] CR2
   - [X] DNG
