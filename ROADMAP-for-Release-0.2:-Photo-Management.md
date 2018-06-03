@@ -13,7 +13,6 @@ What's new:
   - [X] CR2
   - [X] DNG
   - [X] NEF
-  - [ ] [list of different extension](https://www.quora.com/What-is-the-file-extension-of-RAW-image-files), [another one](https://www.quora.com/What-is-the-file-extension-of-RAW-image-files)
 - [X] optimisation: 
   - [X] pictures are lazyloaded and resized on the fly to make user experience much faster and bandwith friendly
   - [X] smart preloading of pictures while navigating to reduce visible loading time
