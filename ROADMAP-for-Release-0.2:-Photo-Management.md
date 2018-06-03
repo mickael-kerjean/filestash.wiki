@@ -8,7 +8,7 @@ What's new:
   - [X] image preview displayed directly from the grid view
 - [X] image metadata: provide an information popup showing relevant EXIF Metadata including location, captured date, camera and shooting parameters
 - [X] navigation: via swiping, buttons (previous, next) or typing a page number
-- [X] support for RAW photos: Canon, Nikon, Sony, Minolta, Olympus, Panasonic, Pentax, Polaroid, Kodak, Samsung, Sigma, Leica, Epson, Fuji, Hasselblad, Mamiya, Ricoh, Aptus
+- [X] support for RAW format from: Canon, Nikon, Sony, Minolta, Olympus, Panasonic, Pentax, Polaroid, Kodak, Samsung, Sigma, Leica, Epson, Fuji, Hasselblad, Mamiya, Ricoh, Aptus
 - [X] optimisation: 
   - [X] pictures are lazyloaded and resized on the fly to make user experience much faster and bandwith friendly
   - [X] smart preloading of pictures while navigating to reduce visible loading time
