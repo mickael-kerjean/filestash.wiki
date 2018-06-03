@@ -10,7 +10,9 @@ What's new:
 - [X] navigation: via swiping, buttons (previous, next) or typing a page number
 - [ ] support for RAW photos: 
   - [X] TIFF
-  - [ ] CR2
+  - [X] CR2
+  - [X] DNG
+  - [X] NEF
   - [ ] [list of different extension](https://www.quora.com/What-is-the-file-extension-of-RAW-image-files), [another one](https://www.quora.com/What-is-the-file-extension-of-RAW-image-files)
 - [X] optimisation: 
   - [X] pictures are lazyloaded and resized on the fly to make user experience much faster and bandwith friendly
