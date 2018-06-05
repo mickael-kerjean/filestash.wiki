@@ -1,4 +1,4 @@
-This release is centered around building a confy place to host your own photos. Because Screenshots is worth more than words, this is it in action:
+This release focus on making Nuage a confy place to host your own photos. Because screenshots is worth more than words, this is it in action:
 
 [GIF Pictures]
 
@@ -14,5 +14,6 @@ What's new:
   - [X] pictures are lazyloaded and resized on the fly to make user experience much faster and bandwith friendly
   - [X] smart preloading of pictures while navigating to reduce visible loading time
 - [X] UI improvements: many minor improvements to make nuage more user friendly
-- [ ] documentation: new installer to create a full blown dropbox alternative
 - [X] bugfixes: quite a few bugs were fix
+
+We've also release a new installer to showcase how you can use Nuage to create an alternative to Dropbox
