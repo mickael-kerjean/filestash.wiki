@@ -1,1 +1,2 @@
-- Release note V0.1: [code](https://github.com/mickael-kerjean/nuage/archive/v0.1.zip)
+- v0.1: [release note](https://github.com/mickael-kerjean/nuage/wiki/Release-0.1:-Org-Mode-everywhere), [code](https://github.com/mickael-kerjean/nuage/archive/v0.1.zip)
+- v0.2: [release note](https://github.com/mickael-kerjean/nuage/wiki/Release-0.2:-Photo-Management), [code](https://github.com/mickael-kerjean/nuage/archive/v0.2.zip)
