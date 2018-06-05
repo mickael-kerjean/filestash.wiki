@@ -1,4 +1,4 @@
-This release is centered around building a confy place to host your own photos. because screenshot is worth more than blabla, this is it:
+This release is centered around building a confy place to host your own photos. Because Screenshots is worth more than words, this is it in action:
 
 [GIF Pictures]
 
