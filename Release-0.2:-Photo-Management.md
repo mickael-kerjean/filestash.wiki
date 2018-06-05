@@ -2,7 +2,7 @@ This release focus on making Nuage a confy place to host your own photos. Becaus
 
 [GIF Pictures]
 
-What's new:
+**What's new:**
 - grid view: 
   - display files as a list or grid
   - image preview displayed directly from the grid view
