@@ -1,6 +1,6 @@
 This release focus on making Nuage a confy place to host your own photos. Because screenshots is worth more than words, this is it in action:
 
-[GIF Pictures]
+![demo release 0.2](https://raw.githubusercontent.com/mickael-kerjean/nuage/master/.assets/img/photo_management.gif)
 
 **What's new:**
 - grid view: 
