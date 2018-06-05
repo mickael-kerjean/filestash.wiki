@@ -10,6 +10,6 @@ This release focus on making Nuage a comfy place to host your own photos. As scr
 - navigation: via swiping, buttons (previous, next) or typing a page number
 - fullscreen mode
 - support for RAW formats: CR2, CRW, DNG, NEF, NRW, TIFF, TIF, RAW, RW2, ARW, SR2, MDC, MRW, ORF, PES, X3F, ERF, RAF, 3FR, MEF, MOS, SRW, DCR, KDC
-- optimisation: lazy scroll, lazy loading of pictures, server side picture resizing for a faster and more bandwith friendly experience, smart preloading of pictures to make transition as fast as it can be
+- optimisation: lazy scroll, lazy loading of thumbnails, server side picture resizing for a faster and more bandwith friendly experience, smart preloading of pictures to make transition as fast as it can be
 - UI improvements: many minor improvements to make nuage more user friendly
 - bugfixes
