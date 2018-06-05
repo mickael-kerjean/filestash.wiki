@@ -1,4 +1,4 @@
-This release focus on making Nuage a comfy place to host your own photos. As a screenshot is worth more than words, this is it in action:
+This release focus on making Nuage a comfy place to host your own photos. As screenshot worths more than words, so this is it in action:
 
 ![demo release 0.2](https://raw.githubusercontent.com/mickael-kerjean/nuage/master/.assets/img/photo_management.gif)
 
