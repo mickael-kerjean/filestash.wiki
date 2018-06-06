@@ -10,4 +10,4 @@ It's a good way to provide access to services to persons without them having kno
 
 # Editor keybinding
 
-There's 3 different keybinding available: emacs, vim or sublime. It can be setup from the [config_client.js](https://github.com/mickael-kerjean/nuage/blob/master/config_client.js#L2)
+There's 3 different keybinding available: emacs, vim or sublime. It can be setup from the [config_client.js](https://github.com/mickael-kerjean/nuage/blob/master/config_client.js#L3)
