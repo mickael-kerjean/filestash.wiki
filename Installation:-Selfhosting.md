@@ -14,6 +14,16 @@ COMING SOON (< end of year 2018)
 ```
 
 # without docker
+
+The project is spread around 2 separate code base: the main server and the transcoding server ([technical reasons](https://github.com/mickael-kerjean/nuage/wiki), [code](github.com/mickael-kerjean/nuage_transform)). Once all the dependencies are installed, you need to run both programs:
+```
+# run the main server: https://github.com/mickael-kerjean/nuage
+TRANSCODER_URL=http://127.0.0.1:8335 SECERT_KEY=randomthing node server/index.js
+
+# run the transcoder server: https://github.com/mickael-kerjean/nuage_transform
+node src/index.js
+```
+
 Support for Ubuntu, Debian, Red Hat Enterprise Linux and Windows is for companies or individual supporting the project: 
 - Individual via [Patreon](https://patreon.com/mickaelk)
 - Companies via [Patreon](https://patreon.com/mickaelk) or [contact us directly](mailto:mickael@kerjean.me)
