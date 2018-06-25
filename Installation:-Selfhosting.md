@@ -18,7 +18,7 @@ COMING SOON (< end of year 2018)
 The project is spread around 2 separate code base: the main server and the transcoding server ([technical reasons](https://github.com/mickael-kerjean/nuage/wiki), [code](github.com/mickael-kerjean/nuage_transform)). Once all the dependencies are installed, you need to run both programs:
 ```
 # run the main server: https://github.com/mickael-kerjean/nuage
-TRANSCODER_URL=http://127.0.0.1:8335 SECERT_KEY=randomthing node server/index.js
+TRANSCODER_URL=http://127.0.0.1:8335 SECRET_KEY=randomthing node server/index.js
 
 # run the transcoder server: https://github.com/mickael-kerjean/nuage_transform
 node src/index.js
