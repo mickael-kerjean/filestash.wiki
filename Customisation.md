@@ -20,5 +20,5 @@ The purpose of the usage statistics module is two folds:
 1. Proactively findout about errors and slow request to fix the root cause in the code in order to make nuage better for everyone
 2. Get an idea of how many install are in the wild and see if there's any usage from it. Without any metric it would be hard to know if the project is getting any traction at all
 
-The collected data includes: timestamp, response time, HTTP status code, hostname, protocol (http or https), HTTP method, URI, referrer, log level
+Last but not least it’s very motivating for me to watch the number of users grow over time. The collected data includes: timestamp, response time, HTTP status code, hostname, protocol (http or https), HTTP method, URI, referrer, log level
 Those logs aren't share with anybody, the only person who has access to it is [Mickael Kerjean](http://mickael.kerkjean.me)
