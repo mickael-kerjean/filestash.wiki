@@ -10,7 +10,7 @@ Using nuage, log activity is sent to `log.kerjean.me`. Those pings include the c
 
 Anyone can opt out from the usage module by following the procedure described in the [documentation](https://github.com/mickael-kerjean/nuage/wiki/Customisation)
 
-Those logs are used for the sole purpose of improving the service and increase my personal motivation while the number grows.
+Those logs are used for the sole purpose of improving the service and increase my personal motivation while watching the number grows over time.
 
 
 # Third Parties
