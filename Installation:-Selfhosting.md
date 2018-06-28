@@ -1,6 +1,6 @@
 *Disclaimer:* 
 - SSL is very strongly recommended. Your session cookie are encrypted but anyone stealing it could access your storage backend. Do yourself a favor and don't use plain HTTP.
-- There's a few way to customise nuage, it includes disabling the usage statistics module, restricting the access to a predefined backend, setup your own api keys for different Oauth providers, editor keybindings, ... For more information, see the [Customisation page](https://github.com/mickael-kerjean/nuage/wiki/Customisation)
+- It is possible to customise nuage in a few ways including disabling the usage statistics module, restricting the access to a predefined backend, setup your own api keys for different Oauth providers, editor keybindings, ... For more information, see the [Customisation page](https://github.com/mickael-kerjean/nuage/wiki/Customisation)
 
 # with docker
 
