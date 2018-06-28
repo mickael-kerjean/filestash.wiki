@@ -18,7 +18,6 @@ By default, nuage is sending logs to `log.kerjean.me`. You can opt out by editin
 The purpose of the usage statistics module is two folds:
 
 1. Proactively findout about errors and slow request to fix the root cause in the code and make nuage better for everyone
-
 2. Get an idea of how many install are in the wild and see if there's any usage from it. Without any metric it would be hard to know if the project is getting any traction at all
 
 The collected data includes: timestamp, response time, HTTP status code, hostname, protocol (http or https), HTTP method, URI, referrer, log level
