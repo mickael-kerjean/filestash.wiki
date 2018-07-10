@@ -3,7 +3,7 @@ COMING SOON
 
 Nuage long term goal is to make selfhosting easy, not hard. Everyone should be able to install their own instance and maintain it. That was the reason I created a docker image in the first place but hearing your feedbacks made me realise it wasn't enough, a lot of people aren't confident in using Docker and the approach itself fall short when it comes to install it on Android.
 
-This release is my response to those pains, starting from today, nuage release will be given as a binary that makes it possible for everyone to use the software without having to go through an horrendous list of instructions.
+This release is my response to those pains, starting from today, nuage release will be given as a binary that makes it possible for everyone to use the software without having to go through an horrendous list of instructions. In the future, I will be creating an automatic upgrade feature that would remove any maintenance needs and will keep your instance fully update all the time `:)`
 
 To use this new release:
 1. go on the release page
