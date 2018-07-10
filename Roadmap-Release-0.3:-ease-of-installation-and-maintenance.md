@@ -17,7 +17,7 @@ cd path/of/unzipped/release
 ./nuage
 ```
 
-Since last release a few other things came out:
+Since nuage v0.2 a few things came out:
 - a brand new logo (big thank you to ssnjrthegr8)
 - admin panel: you can now edit the settings in nuage straight from the interface
 - hidden file: can toggle visibility using ctrl+h
