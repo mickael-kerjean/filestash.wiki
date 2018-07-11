@@ -24,4 +24,5 @@ Since nuage v0.2 a few things came out:
 - design improvement: a lot of small change to make the experience more confortable
 - text editor: save before quit popup
 - text editor: can pick different keybinding depending on your preferences (emacs, vim or sublime)
+- automatically navigate to home path upon login for supported backend (sftp, ftp)
 - bugfixes
