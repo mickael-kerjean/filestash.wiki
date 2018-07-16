@@ -8,6 +8,18 @@ You can customise the connection page by editing [this file](https://github.com/
 
 It's a good way to provide access to services to persons without them having knowledge about the underlying system they're connecting to.
 
+# Setting up Dropbox and Google Drive
+
+Google drive:
+1) Enable the drive api: https://console.developers.google.com/apis/api/drive.googleapis.com/overview
+2) Create credentials: https://console.developers.google.com/apis/credentials/oauthclient
+3) Publish your credentials in the config.json
+
+Dropbox:
+1) create an third party app: https://www.dropbox.com/developers/apps/create
+2) dropbox api -> "Full Dropbox" or "App folder" -> whatever name you want -> set redirect URI to https://example.com/login
+3) Public your credentials in the config.json
+
 # Editor keybinding
 
 There's 3 different keybinding available: emacs, vim or sublime. It can be setup from the [config_client.js](https://github.com/mickael-kerjean/nuage/blob/master/config_client.js#L3)
