@@ -13,12 +13,12 @@ Can be quite a cool way to provide access without your users having knowledge ab
 Google drive:
 1) Enable the drive api: https://console.developers.google.com/apis/api/drive.googleapis.com/overview
 2) Create credentials: https://console.developers.google.com/apis/credentials/oauthclient
-3) Publish your credentials in the config.json or via the GDRIVE_CLIENT_ID and GDRIVE_CLIENT_SECRET env variable
+3) Publish your credentials in the config.json or via the `GDRIVE_CLIENT_ID` and `GDRIVE_CLIENT_SECRET` env variable
 
 Dropbox:
 1) create an third party app: https://www.dropbox.com/developers/apps/create
 2) dropbox api -> "Full Dropbox" or "App folder" -> whatever name you want -> set redirect URI to https://example.com/login
-3) Public your credentials in the config.json or via the DROPBOX_CLIENT_ID env variable
+3) Public your credentials in the config.json or via the `DROPBOX_CLIENT_ID` env variable
 
 # Editor keybinding
 
