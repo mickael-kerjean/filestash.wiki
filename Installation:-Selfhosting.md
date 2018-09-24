@@ -23,7 +23,8 @@ Support for Ubuntu, Debian, Red Hat Enterprise Linux and Windows is for companie
 - Individual via [Patreon](https://patreon.com/mickaelk)
 - Companies via [Patreon](https://patreon.com/mickaelk) or [contact us directly](mailto:mickael@kerjean.me)
 
-# Android
+# Android (UNMAINTAINED)
+
 requires to install [Termux](https://termux.com/) (either from the [play store](https://play.google.com/store/apps/details?id=com.termux) or [fdroid](https://f-droid.org/packages/com.termux/))
 
 open Termux and type:
