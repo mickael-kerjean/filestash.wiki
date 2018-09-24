@@ -1,5 +1,5 @@
 *Disclaimer:* 
-- SSL is very strongly recommended. Your session cookie are encrypted but anyone stealing it could access your storage backend. Do yourself a favor and don't use plain HTTP.
+- **SSL is very strongly recommended**. Your session cookie are encrypted but anyone stealing it could access your storage backend. Do yourself a favor and don't use plain HTTP.
 - Nuage will not work on those weird servers providing support for nothing else than PHP based applications. If you run one of those, it's time for an upgrade, we've pass 2000 since quite a few years already.
 - It is possible to customise nuage in a few ways including disabling the usage statistics module, restricting the access to a predefined backend, setup your own api keys for different Oauth providers, editor keybindings, ... For more information, see the [Customisation page](https://github.com/mickael-kerjean/nuage/wiki/Customisation)
 
