@@ -24,6 +24,9 @@ Support for Ubuntu, Debian, Red Hat Enterprise Linux and Windows is for companie
 - Companies via [Patreon](https://patreon.com/mickaelk) or [contact us directly](mailto:mickael@kerjean.me)
 
 # Android (UNMAINTAINED)
+The installation is broken on Android (https://github.com/mickael-kerjean/nuage/issues/104) and I don't have a Android phone to fix this. Feel free to send a pull request if you got a working script. Nuage needs 2 main dependencies: Libraw and libvips that needs to be compile from source.
+
+======================
 
 requires to install [Termux](https://termux.com/) (either from the [play store](https://play.google.com/store/apps/details?id=com.termux) or [fdroid](https://f-droid.org/packages/com.termux/))
 
