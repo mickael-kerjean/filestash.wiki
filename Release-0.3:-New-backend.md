@@ -1,1 +1,0 @@
-This release has been a complete rework of the entire backend to move from one technology (NodeJS) to another (Golang). 
