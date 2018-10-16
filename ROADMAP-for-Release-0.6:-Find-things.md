@@ -6,14 +6,11 @@ This release will build 2 very important features to nuage: tag and search
 **Tags**: Tagged data appear as a folder in the homepage alonside your frequently access data
 
 TODO:
-- [ ] search design
-- [ ] search page result design
+- [X] search design
+- [X] search page result design
 - [ ] search indexing
-- [ ] search mechanics via service worker
 - [ ] tags design
 - [ ] tags mechanics
-- [ ] browser cache persistence on logout build straight in the file system via the .nuage directory
-
 
 [GIF]
 
