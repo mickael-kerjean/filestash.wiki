@@ -1,1 +1,1 @@
-  
+  The wiki has been deprecated. see the documentation [on our website](https://www.filestash.app/)
