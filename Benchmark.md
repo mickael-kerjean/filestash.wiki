@@ -162,3 +162,48 @@ Percentage of the requests served within a certain time (ms)
  100%  14627 (longest request)
 ```
 peak RAM: 96MB
+
+
+# API call to list file within a directory using openssh-server in the same machine:
+```
+ab -k -c 1000 -n 100000 -H "X-Requested-With: XmlHttpRequest" -H "Cookie: xxxxx" http://127.0.0.1:8334/api/files/ls?path=%2F
+```
+```
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            8334
+
+Document Path:          /api/files/ls?path=%2F
+Document Length:        1344 bytes
+
+Concurrency Level:      1000
+Time taken for tests:   28.417 seconds
+Complete requests:      100000
+Failed requests:        0
+Keep-Alive requests:    100000
+Total transferred:      160800000 bytes
+HTML transferred:       134400000 bytes
+Requests per second:    3518.99 [#/sec] (mean)
+Time per request:       284.172 [ms] (mean)
+Time per request:       0.284 [ms] (mean, across all concurrent requests)
+Transfer rate:          5525.91 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    1  22.8      0    1027
+Processing:    20  283  40.7    281    1211
+Waiting:        1  283  40.7    281    1211
+Total:         20  284  47.0    281    1318
+
+Percentage of the requests served within a certain time (ms)
+  50%    281
+  66%    291
+  75%    298
+  80%    303
+  90%    316
+  95%    330
+  98%    351
+  99%    365
+ 100%   1318 (longest request)
+```
+peak RAM: 108MB
