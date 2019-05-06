@@ -11,23 +11,23 @@ Document Path:          /
 Document Length:        11413 bytes
 
 Concurrency Level:      10
-Time taken for tests:   10.737 seconds
+Time taken for tests:   8.553 seconds
 Complete requests:      50000
 Failed requests:        0
 Keep-Alive requests:    0
 Total transferred:      581500000 bytes
 HTML transferred:       570650000 bytes
-Requests per second:    4656.81 [#/sec] (mean)
-Time per request:       2.147 [ms] (mean)
-Time per request:       0.215 [ms] (mean, across all concurrent requests)
-Transfer rate:          52889.31 [Kbytes/sec] received
+Requests per second:    5845.90 [#/sec] (mean)
+Time per request:       1.711 [ms] (mean)
+Time per request:       0.171 [ms] (mean, across all concurrent requests)
+Transfer rate:          66394.38 [Kbytes/sec] received
 
 Connection Times (ms)
               min  mean[+/-sd] median   max
-Connect:        0    1  24.8      0    1026
-Processing:     0    1   1.2      1      24
-Waiting:        0    1   0.9      1      18
-Total:          0    2  24.9      1    1027
+Connect:        0    0   0.1      0       3
+Processing:     0    2   1.2      1      29
+Waiting:        0    1   0.9      1      23
+Total:          0    2   1.2      1      29
 
 Percentage of the requests served within a certain time (ms)
   50%      1
@@ -37,8 +37,8 @@ Percentage of the requests served within a certain time (ms)
   90%      3
   95%      4
   98%      5
-  99%      7
- 100%   1027 (longest request)
+  99%      6
+ 100%     29 (longest request)
 ```
 - 100 concurrent connection: `ab -k -c 100 -n 50000 http://127.0.0.1:8334/`:
 ```
