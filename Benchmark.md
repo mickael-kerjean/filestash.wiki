@@ -79,6 +79,7 @@ Percentage of the requests served within a certain time (ms)
   99%     48
  100%    112 (longest request)
 ```
+peak RAM: 55MB
 
 - 1000 concurrent connection: `ab -k -c 1000 -n 50000 http://127.0.0.1:8334/`:
 ```
@@ -119,6 +120,8 @@ Percentage of the requests served within a certain time (ms)
   99%   1389
  100%   3382 (longest request)
 ```
+peak RAM: 71MB
+
 - 4000 concurrent connection: `ab -k -c 3000 -n 50000 http://127.0.0.1:8334/`:
 ```
 Server Software:        
@@ -158,3 +161,4 @@ Percentage of the requests served within a certain time (ms)
   99%   4870
  100%  14627 (longest request)
 ```
+peak RAM: 96MB
