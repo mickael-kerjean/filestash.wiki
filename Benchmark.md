@@ -1,4 +1,4 @@
-With Lenovo X270: corei5 and 8GB of RAM
+With Lenovo X270: basic corei5, 4 cores and 8GB of RAM
 
 # Index page:
 - 10 concurrent connection: `ab -k -c 10 -n 50000 http://127.0.0.1:8334/`:
