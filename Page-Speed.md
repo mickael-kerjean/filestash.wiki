@@ -3,3 +3,6 @@ Report from: *https://gtmetrix.com/*:
 
 Report from *http://webpagetest.org*:
 ![http://webpagetest.org](https://github.com/mickael-kerjean/filestash_images/blob/master/screenshots/bench_webpagetest.png?raw=true)
+
+Report from *http://uptrends.com*:
+![http://uptrends.com](https://github.com/mickael-kerjean/filestash_images/blob/master/screenshots/bench_uptrends.png?raw=true)
